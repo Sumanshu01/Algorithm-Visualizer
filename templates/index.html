@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlgoLoom | Inside Algorithms</title>
+    <!-- Use Google Fonts securely -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="/">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 22h14a2 2 0 0 0 2-2V7.5L14.5 2H6a2 2 0 0 0-2 2v4"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <path d="m3 15 2 2 4-4"></path>
+                </svg>
+                AlgoLoom
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <h1 class="hero-title">Inside Algorithms: Learn by Seeing</h1>
+        <p class="hero-subtitle">Interactive step-by-step visualizations to master data structures and algorithms
+            intuitively. Stop memorizing code and start understanding the underlying logic.</p>
+
+        <section class="category-section">
+            <h2 class="category-title">Sorting Algorithms</h2>
+            <div class="card-grid">
+                <a href="/selection?category=sorting&algo=bubble_sort" class="algo-card">
+                    <h3>Bubble Sort</h3>
+                    <p>A simple algorithm that repeatedly steps through the list, compares adjacent elements and swaps
+                        them if they are in the wrong order.</p>
+                </a>
+                <a href="/selection?category=sorting&algo=selection_sort" class="algo-card">
+                    <h3>Selection Sort</h3>
+                    <p>Sorts an array by repeatedly finding the minimum element from unsorted part and putting it at the
+                        beginning.</p>
+                </a>
+                <a href="/selection?category=sorting&algo=insertion_sort" class="algo-card">
+                    <h3>Insertion Sort</h3>
+                    <p>Builds the final sorted array one item at a time. It is much less efficient on large lists than
+                        more advanced algorithms such as quicksort.</p>
+                </a>
+                <a href="/selection?category=sorting&algo=merge_sort" class="algo-card">
+                    <h3>Merge Sort</h3>
+                    <p>An efficient, general-purpose, Divide and Conquer based sorting algorithm.</p>
+                </a>
+                <a href="/selection?category=sorting&algo=quick_sort" class="algo-card">
+                    <h3>Quick Sort</h3>
+                    <p>A highly efficient sorting algorithm and is based on partitioning of array of data into smaller
+                        arrays.</p>
+                </a>
+            </div>
+        </section>
+
+        <section class="category-section">
+            <h2 class="category-title">Searching Algorithms</h2>
+            <div class="card-grid">
+                <a href="/selection?category=searching&algo=linear_search" class="algo-card">
+                    <h3>Linear Search</h3>
+                    <p>Sequentially checks each element of the list until a match is found or the whole list has been
+                        searched.</p>
+                </a>
+                <a href="/selection?category=searching&algo=binary_search" class="algo-card">
+                    <h3>Binary Search</h3>
+                    <p>Finds the position of a target value within a sorted array by repeatedly dividing the search
+                        interval in half.</p>
+                </a>
+            </div>
+        </section>
+
+        <section class="category-section">
+            <h2 class="category-title">Data Structures</h2>
+            <div class="card-grid">
+                <a href="/selection?category=data_structure&algo=stack" class="algo-card">
+                    <h3>Stack</h3>
+                    <p>A linear data structure that follows the LIFO (Last In First Out) principle.</p>
+                </a>
+                <a href="/selection?category=data_structure&algo=queue" class="algo-card">
+                    <h3>Queue</h3>
+                    <p>A linear data structure that follows the FIFO (First In First Out) principle.</p>
+                </a>
+                <a href="/selection?category=data_structure&algo=linked_list" class="algo-card">
+                    <h3>Linked List Traversal</h3>
+                    <p>A linear collection of data elements whose order is not given by their physical placement in
+                        memory.</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p class="project-name">AlgoLoom</p>
+            <h1><p class="developer-info">Developed by Sumanshu Jindal</p></h1>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/sumanshu-jindal-5451b5310/" target="_blank" aria-label="LinkedIn">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <a href="https://github.com/Sumanshu01" target="_blank" aria-label="GitHub">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                        </path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
